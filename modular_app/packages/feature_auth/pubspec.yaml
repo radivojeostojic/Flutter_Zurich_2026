@@ -1,0 +1,24 @@
+name: feature_auth
+description: Authentication feature — login, registration, password reset.
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Depends DOWN only — core and shared. Never on other features.
+  core_network:
+    path: ../core_network
+  core_auth:
+    path: ../core_auth
+  shared_models:
+    path: ../shared_models
+  flutter_bloc: ^8.1.0
+  firebase_auth: ^4.15.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  mocktail: ^1.0.0

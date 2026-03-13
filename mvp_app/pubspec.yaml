@@ -1,0 +1,20 @@
+name: ecommerce_app
+description: Flutter e-commerce MVP — flat structure, no architecture.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  stripe_payment: ^1.1.4
+  shared_preferences: ^2.2.0
+  cached_network_image: ^3.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter

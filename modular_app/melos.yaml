@@ -1,0 +1,31 @@
+name: ecommerce_workspace
+repository: https://github.com/example/ecommerce-app
+
+packages:
+  - packages/**
+
+command:
+  bootstrap:
+    usePubspecOverrides: true
+
+scripts:
+  analyze:
+    run: melos exec -- dart analyze --fatal-warnings
+    description: Run dart analyze in all packages.
+
+  test:
+    run: melos exec -- flutter test
+    description: Run tests in all packages.
+    packageFilters:
+      dirExists: test
+
+  check_arch:
+    run: ./scripts/check_architecture.sh
+    description: Verify no cross-feature imports exist.
+
+  ci:
+    description: Full CI pipeline — analyze, architecture check, test.
+    steps:
+      - analyze
+      - check_arch
+      - test

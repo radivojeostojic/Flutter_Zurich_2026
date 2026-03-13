@@ -1,0 +1,9 @@
+name: core_auth
+description: >
+  Abstract auth contract for cross-feature communication.
+  Features depend on this, NOT on feature_auth directly.
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies: {}

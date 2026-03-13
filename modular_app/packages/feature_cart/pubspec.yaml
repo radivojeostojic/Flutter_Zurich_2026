@@ -1,0 +1,20 @@
+name: feature_cart
+description: Cart feature — cart management, item add/remove.
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  core_network:
+    path: ../core_network
+  shared_models:
+    path: ../shared_models
+  flutter_bloc: ^8.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  mocktail: ^1.0.0

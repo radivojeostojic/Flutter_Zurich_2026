@@ -1,0 +1,10 @@
+name: core_design_system
+description: Shared theme, typography, reusable widgets.
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter

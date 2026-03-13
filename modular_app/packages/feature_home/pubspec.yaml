@@ -1,0 +1,24 @@
+name: feature_home
+description: Home feature — product listing, search, category filters.
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Depends DOWN only — never on feature_auth, feature_cart, etc.
+  core_network:
+    path: ../core_network
+  core_design_system:
+    path: ../core_design_system
+  shared_models:
+    path: ../shared_models
+  flutter_bloc: ^8.1.0
+  cached_network_image: ^3.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  mocktail: ^1.0.0

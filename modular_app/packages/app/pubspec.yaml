@@ -1,0 +1,33 @@
+name: app
+description: Shell package — routing, DI wiring, main.dart. Depends on everything.
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Features — app is the only package that imports all features
+  feature_auth:
+    path: ../feature_auth
+  feature_home:
+    path: ../feature_home
+  feature_cart:
+    path: ../feature_cart
+  feature_checkout:
+    path: ../feature_checkout
+  feature_profile:
+    path: ../feature_profile
+  # Core & shared
+  core_network:
+    path: ../core_network
+  core_auth:
+    path: ../core_auth
+  core_design_system:
+    path: ../core_design_system
+  shared_models:
+    path: ../shared_models
+  # Routing & DI
+  go_router: ^14.0.0
+  get_it: ^7.6.0

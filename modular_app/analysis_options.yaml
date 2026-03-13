@@ -1,0 +1,36 @@
+# Strict analysis options — from the talk (Slide 42)
+#
+# "Copy this file. Five minutes of configuration.
+#  It'll catch more architectural violations than a month of code reviews."
+
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  language:
+    strict-casts: true        # Catches `dynamic` leaking into your code
+    strict-raw-types: true    # No List without List<String>
+    strict-inference: true    # No ambiguous type inference
+
+  errors:
+    # THE BOUNDARY ENFORCER — makes package boundaries real.
+    # Importing src/ from another package becomes a compile error.
+    implementation_imports: error
+
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+
+linter:
+  rules:
+    # Forces package: syntax — makes every dependency visible in the import.
+    # "You can grep for cross-feature dependencies in seconds."
+    avoid_relative_lib_imports: true
+
+    # General quality
+    prefer_const_constructors: true
+    prefer_const_declarations: true
+    prefer_final_locals: true
+    avoid_print: true
+    cancel_subscriptions: true
+    close_sinks: true
+    unawaited_futures: true

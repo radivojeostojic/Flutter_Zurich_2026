@@ -1,0 +1,14 @@
+name: core_network
+description: HTTP client, interceptors, error handling. All network access goes through here.
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  http: ^1.1.0
+  shared_models:
+    path: ../shared_models
+
+dev_dependencies:
+  test: ^1.24.0
+  mocktail: ^1.0.0

@@ -1,0 +1,25 @@
+name: feature_checkout
+description: Checkout feature — payment flow via Stripe.
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # NOTE: depends on core_auth for AuthStateProvider (abstract contract),
+  # NOT on feature_auth. This is the dependency rule in action.
+  core_auth:
+    path: ../core_auth
+  core_network:
+    path: ../core_network
+  shared_models:
+    path: ../shared_models
+  flutter_bloc: ^8.1.0
+  stripe_checkout: ^1.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  mocktail: ^1.0.0

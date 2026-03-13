@@ -1,0 +1,9 @@
+name: shared_models
+description: >
+  Entities that cross feature boundaries — Product, User, Order, CartItem.
+  Lives at the bottom of the dependency graph.
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies: {}
